@@ -1,0 +1,52 @@
+/* Design tokens extraídos do protótipo "Gestão Unifor Hub" (Figma). */
+:root {
+  /* Cores principais */
+  --color-primary: #1c4684;          /* Botão primário / cor primária */
+  --color-primary-hover: #163a6e;
+  --color-sidebar-from: #102f5a;     /* Barra lateral (gradiente) */
+  --color-sidebar-to: #1d4d87;
+  --color-sidebar-muted: #c2daff;    /* Títulos de seção da barra lateral */
+  --color-bg: #f5f7fb;               /* Fundo das telas */
+  --color-surface: #ffffff;
+  --color-border: #93a6c4;           /* Bordas de cards, campos e tabelas */
+  --color-divider: #c9d4e5;
+  --color-text: #000b1c;             /* Títulos */
+  --color-text-strong: #000000;
+  --color-muted: #68758a;            /* Textos secundários */
+  --color-link: #3973e6;
+  --color-accent: #2e66ba;           /* Pílulas azuis */
+  --color-accent-soft: rgba(46, 102, 186, 0.15);
+  --color-success: #1f9d72;
+  --color-success-soft: rgba(31, 157, 114, 0.15);
+  --color-warning: #d79518;
+  --color-warning-soft: rgba(215, 149, 24, 0.15);
+  --color-danger: #d42a2a;
+  --color-danger-soft: rgba(212, 42, 42, 0.12);
+  --color-danger-strong: #8e1d1d;    /* Botão "Gerar advertência" */
+
+  /* Gráficos */
+  --chart-residente: #658fc3;
+  --chart-nao-residente: #004af7;
+  --chart-track: #93a6c4;
+  --chart-fill: #004af7;
+
+  /* Avatar */
+  --avatar-from: #96b8e3;
+  --avatar-to: #658fc3;
+  --avatar-square-from: #22426b;
+  --avatar-square-to: #6082ad;
+
+  /* Forma */
+  --radius: 10px;
+  --radius-pill: 14px;
+  --shadow-card: none;
+  --shadow-soft: none;
+
+  /* Tipografia (Segoe UI no Figma) */
+  --font: 'Segoe UI', 'Selawik', system-ui, -apple-system, 'Helvetica Neue', Roboto, Arial, sans-serif;
+
+  /* Layout */
+  --sidebar-w: 260px;
+  --topbar-h: 68px;
+  --page-pad-x: clamp(16px, 2.9vw, 54px);
+}

@@ -1,0 +1,13 @@
+// Logs em JSON (uma linha por evento): a Vercel e qualquer agregador conseguem filtrar por campo.
+function write(level, msg, fields) {
+  if (process.env.LOG_LEVEL === 'silent') return;
+  const line = JSON.stringify({ time: new Date().toISOString(), level, msg, ...fields });
+  if (level === 'error') console.error(line);
+  else console.log(line);
+}
+
+export const logger = {
+  info: (msg, fields = {}) => write('info', msg, fields),
+  warn: (msg, fields = {}) => write('warn', msg, fields),
+  error: (msg, fields = {}) => write('error', msg, fields),
+};
